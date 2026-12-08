@@ -1,0 +1,137 @@
+{
+  "name": "自建常用源",
+  "identifier": "com.selfhost.livecontainer.source",
+  "subtitle": "常用开源应用合集",
+  "description": "自用的开源 App 合集，供 LiveContainer / SideStore 添加使用。",
+  "iconURL": "https://YOURNAME.github.io/YOURREPO/icons/source-icon.png",
+  "headerURL": "https://YOURNAME.github.io/YOURREPO/icons/source-icon.png",
+  "tintColor": "#2F6BFF",
+  "apps": [
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "追番订阅工具",
+      "localizedDescription": "支持自定义规则源的番剧订阅与观看工具，可按规则抓取番剧列表与播放源。",
+      "iconURL": "https://YOURNAME.github.io/YOURREPO/icons/com.example.kazumi.png",
+      "tintColor": "#4A90E2",
+      "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/Kazumi-2.4.9.ipa",
+      "versions": [
+        {
+          "version": "2.4.9",
+          "buildVersion": "20409",
+          "date": "2026-12-08",
+          "size": 30514267,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/Kazumi-2.4.9.ipa",
+          "localizedDescription": "支持自定义规则源的番剧订阅与观看工具，可按规则抓取番剧列表与播放源。"
+        }
+      ]
+    },
+    {
+      "name": "AniCh",
+      "bundleIdentifier": "app.anich",
+      "developerName": "Sle2p",
+      "subtitle": "追番与番剧库",
+      "localizedDescription": "番剧浏览、收藏与播放工具，支持多来源切换。",
+      "iconURL": "https://YOURNAME.github.io/YOURREPO/icons/app.anich.png",
+      "tintColor": "#FF6A88",
+      "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/AniCh-1.5.29.ipa",
+      "versions": [
+        {
+          "version": "1.5.29",
+          "buildVersion": "1",
+          "date": "2026-12-08",
+          "size": 41583725,
+          "minOSVersion": "12.0",
+          "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/AniCh-1.5.29.ipa",
+          "localizedDescription": "番剧浏览、收藏与播放工具，支持多来源切换。"
+        }
+      ]
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "subtitle": "多平台番剧客户端",
+      "localizedDescription": "开源的多平台番剧客户端，支持弹幕、收藏与时间表。",
+      "iconURL": "https://YOURNAME.github.io/YOURREPO/icons/org.animeko.animeko.png",
+      "tintColor": "#5AC8FA",
+      "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/Animeko-6.4.1.ipa",
+      "versions": [
+        {
+          "version": "6.4.1",
+          "buildVersion": "6.4.199",
+          "date": "2026-12-08",
+          "size": 48615556,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/Animeko-6.4.1.ipa",
+          "localizedDescription": "开源的多平台番剧客户端，支持弹幕、收藏与时间表。"
+        }
+      ]
+    },
+    {
+      "name": "小果影视",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "影视资源聚合",
+      "localizedDescription": "影视内容聚合客户端，支持搜索与多线路播放。",
+      "iconURL": "https://YOURNAME.github.io/YOURREPO/icons/com.yingshib.xg.png",
+      "tintColor": "#FF9500",
+      "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/GuoApp-2.0.7-119.ipa",
+      "versions": [
+        {
+          "version": "2.0.7",
+          "buildVersion": "119342",
+          "date": "2026-12-08",
+          "size": 54973921,
+          "minOSVersion": "15.5",
+          "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/GuoApp-2.0.7-119.ipa",
+          "localizedDescription": "影视内容聚合客户端，支持搜索与多线路播放。"
+        }
+      ]
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "短剧观看",
+      "localizedDescription": "短剧内容浏览与播放客户端。",
+      "iconURL": "https://YOURNAME.github.io/YOURREPO/icons/com.local.STV.png",
+      "tintColor": "#AF52DE",
+      "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/iDuanJu-1.0.18b19.ipa",
+      "versions": [
+        {
+          "version": "1.0.18",
+          "buildVersion": "19",
+          "date": "2026-12-08",
+          "size": 60656020,
+          "minOSVersion": "16.0",
+          "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/iDuanJu-1.0.18b19.ipa",
+          "localizedDescription": "短剧内容浏览与播放客户端。"
+        }
+      ]
+    },
+    {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "漫画阅读",
+      "localizedDescription": "开源漫画阅读客户端，支持多来源与本地收藏。",
+      "iconURL": "https://YOURNAME.github.io/YOURREPO/icons/com.hentaipark.hentaiPark.png",
+      "tintColor": "#FF3B30",
+      "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/HentaiPark-0.16.1-90.ipa",
+      "versions": [
+        {
+          "version": "0.16.1",
+          "buildVersion": "90",
+          "date": "2026-12-08",
+          "size": 15545295,
+          "minOSVersion": "15.0",
+          "downloadURL": "https://YOURNAME.github.io/YOURREPO/ipas/HentaiPark-0.16.1-90.ipa",
+          "localizedDescription": "开源漫画阅读客户端，支持多来源与本地收藏。"
+        }
+      ]
+    }
+  ]
+}
