@@ -78,15 +78,15 @@
       "localizedDescription": "影视内容聚合客户端，支持搜索与多线路播放。",
       "iconURL": "https://azamiwwys.github.io/livecontainer-source/icons/com.yingshib.xg.png",
       "tintColor": "#FF9500",
-      "downloadURL": "https://azamiwwys.github.io/livecontainer-source/ipas/GuoApp-2.0.7-119.ipa",
+      "downloadURL": "https://azamiwwys.github.io/livecontainer-source/ipas/GuoApp-2.0.7-119344.ipa",
       "versions": [
         {
           "version": "2.0.7",
-          "buildVersion": "119342",
-          "date": "2026-12-08",
-          "size": 54973921,
+          "buildVersion": "119344",
+          "date": "2026-12-11",
+          "size": 55064530,
           "minOSVersion": "15.5",
-          "downloadURL": "https://azamiwwys.github.io/livecontainer-source/ipas/GuoApp-2.0.7-119.ipa",
+          "downloadURL": "https://azamiwwys.github.io/livecontainer-source/ipas/GuoApp-2.0.7-119344.ipa",
           "localizedDescription": "影视内容聚合客户端，支持搜索与多线路播放。"
         }
       ]
@@ -99,15 +99,15 @@
       "localizedDescription": "短剧内容浏览与播放客户端。",
       "iconURL": "https://azamiwwys.github.io/livecontainer-source/icons/com.local.STV.png",
       "tintColor": "#AF52DE",
-      "downloadURL": "https://azamiwwys.github.io/livecontainer-source/ipas/iDuanJu-1.0.18b19.ipa",
+      "downloadURL": "https://azamiwwys.github.io/livecontainer-source/ipas/iDuanJu-1.0.21b22.ipa",
       "versions": [
         {
-          "version": "1.0.18",
-          "buildVersion": "19",
-          "date": "2026-12-08",
-          "size": 60656020,
+          "version": "1.0.21",
+          "buildVersion": "22",
+          "date": "2026-12-11",
+          "size": 60809009,
           "minOSVersion": "16.0",
-          "downloadURL": "https://azamiwwys.github.io/livecontainer-source/ipas/iDuanJu-1.0.18b19.ipa",
+          "downloadURL": "https://azamiwwys.github.io/livecontainer-source/ipas/iDuanJu-1.0.21b22.ipa",
           "localizedDescription": "短剧内容浏览与播放客户端。"
         }
       ]
